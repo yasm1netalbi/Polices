@@ -1,0 +1,49 @@
+/* =========================================
+   1. FAMILLE : GT America
+   ========================================= */
+
+@font-face {
+  font-family: 'GT America';
+  src: url('https://github.io') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'GT America';
+  src: url('https://github.io') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'GT America';
+  src: url('https://github.io') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'GT America';
+  src: url('https://github.io') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* =========================================
+   2. FAMILLE : Publico Text
+   ========================================= */
+
+@font-face {
+  font-family: 'Publico Text';
+  src: url('https://github.io') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Publico Text';
+  src: url('https://github.io') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+}
